@@ -58,7 +58,6 @@ my-ollama-amd:
 - `charly.yml` — the `ollama-rocm:` candy entity: the `require:` on
   `pod-ollama`, the `security:` block, the `distro:` package arm, and the
   `plan:` `check:` assertion.
-- `CHANGELOG/` — per-CalVer release history.
 - `README.md` — this user overview.
 
 ## Related
